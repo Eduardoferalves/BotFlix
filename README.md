@@ -274,7 +274,7 @@ Este projeto é de uso pessoal. Sinta-se livre para adaptá-lo conforme suas nec
 
 ## 👤 Créditos
 
-- **Conceito e Desenvolvimento:** Seu Nome Aqui
+- **Conceito e Desenvolvimento:** Eduardo
 - **IA:** Google Gemini
 - **Banco de Dados de Filmes:** TheMovieDB
 - **Orquestração:** N8N
